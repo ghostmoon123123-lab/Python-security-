@@ -1,0 +1,16 @@
+# your personal files: progress, settings, your code, your reports
+progress.json
+progress.json.broken
+lab.json
+workspace/
+reports/
+
+# Python / tooling
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+.pytest_cache/
+.ruff_cache/

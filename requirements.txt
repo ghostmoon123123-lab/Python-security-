@@ -1,0 +1,4 @@
+rich>=13.0
+requests>=2.28
+# installs PyHack Lab itself, so `from pyhacklab...` works in your own scripts
+-e .
